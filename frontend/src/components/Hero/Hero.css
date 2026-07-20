@@ -1,0 +1,159 @@
+.hero{
+
+padding:90px 20px 60px;
+text-align:center;
+
+}
+
+
+.hero-tag{
+
+font-size:10px;
+letter-spacing:3px;
+color:#0B8DA7;
+font-weight:600;
+margin-bottom:28px;
+
+}
+
+
+.hero h1{
+
+max-width:760px;
+margin:auto;
+font-size:30px;
+line-height:1.18;
+font-weight:800;
+color:#111827;
+
+}
+
+
+.hero-text{
+
+max-width:720px;
+margin:32px auto;
+font-size:15px;
+line-height:1.8;
+color:#64748B;
+
+}
+
+
+.hero-buttons{
+
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:35px;
+
+}
+
+
+.primary{
+
+background:#111827;
+color:white;
+padding:16px 34px;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:600;
+
+}
+
+
+.secondary{
+
+background:white;
+border:1px solid #D1D5DB;
+padding:16px 34px;
+border-radius:10px;
+font-size:18px;
+color:#94A3B8;
+
+}
+
+
+/* Tablet */
+
+@media(max-width:1024px){
+
+.hero{
+
+padding:80px 40px;
+
+}
+
+
+.hero h1{
+
+font-size:46px;
+
+}
+
+
+.hero-text{
+
+font-size:18px;
+
+}
+
+}
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero{
+
+padding:60px 20px;
+
+}
+
+
+.hero h1{
+
+font-size:34px;
+line-height:1.25;
+
+}
+
+
+.hero-text{
+
+font-size:16px;
+
+}
+
+
+.hero-buttons{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+
+.hero-buttons button{
+
+width:100%;
+max-width:320px;
+
+}
+
+}
+
+
+/* Small phones */
+
+@media(max-width:360px){
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+}

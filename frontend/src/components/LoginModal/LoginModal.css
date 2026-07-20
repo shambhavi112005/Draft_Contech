@@ -1,0 +1,14 @@
+@import "../SignupModal/SignupModal.css";
+@media(max-width:768px){
+
+.modal-card{
+
+width:95%;
+
+padding:24px;
+
+margin:20px;
+
+}
+
+}
